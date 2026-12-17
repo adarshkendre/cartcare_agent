@@ -23,6 +23,8 @@ Never commit or share the key. Live requests use Groq and may incur provider usa
 
 ## Run the demo
 
+Deployed app: https://cartcareagent.streamlit.app/
+
 ```powershell
 .\.venv\Scripts\python.exe -m streamlit run app.py
 ```
